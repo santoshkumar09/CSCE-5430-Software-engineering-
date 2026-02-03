@@ -1,7 +1,19 @@
 # AI Agent Job Application Tracker with Gmail Auto-Status Updates
 
-CSCE 5430 – Spring 2026  
-Deliverable 1 – Project Proposal, Plan, and Risk Management
+Project Title: AI Agent Job Application Tracker with Gmail Auto Status Updates
+Group Name: 6 engineers
+Course: CSCE 5430 – Spring 2026
+Instructor: Hyunsook Do
+
+
+## Team Members
+
+- Venkata Sai Panyam  
+- Samhitha Reddy Mallu  
+- Lavanya Vemireddy  
+- Ruchitha Dammalapati  
+- Tejasri Pasupuleti  
+- Adithi Reddy Arikatla  
 
 ## Project Overview
 
@@ -12,15 +24,6 @@ Key ideas:
 - Gmail-based auto status updates with an evidence trail
 - AI “apply assistant” for tailored application materials
 - Notifications for follow-ups and deadlines
-
-## Team Members
-
-- Venkata Sai Panyam  
-- Samhitha Reddy Mallu  
-- Lavanya Vemireddy  
-- Ruchitha Dammalapati  
-- Tejasri Pasupuleti  
-- Adithi Reddy Arikatla  
 
 ## Technology Stack (Planned)
 
