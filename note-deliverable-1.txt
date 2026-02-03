@@ -1,0 +1,33 @@
+Deliverable 1 – File Map
+
+1) Main Report
+   File name: Deliverable-I.docx
+   Location:  Deliverable 1/Deliverable-I.docx
+
+2) Presentation Slide Deck
+   File name: Deliverable-I-Presentation.pptx
+   Location:  Deliverable 1/Deliverable-I-Presentation.pptx
+
+3) Presentation Video
+   File name: Deliverable-I-Presentation.mp4
+   Location:  Deliverable 1/Deliverable-I-Presentation.mp4
+
+4) README (Repository Overview and Directory Structure)
+   File name: README.md
+   Location:  README.md (repository root)
+
+5) Initial Meeting Minutes
+   File name: 2026-01-28-Deliverable1-minutes.md
+   Location:  MoM/2026-01-28-Deliverable1-minutes.md
+
+6) Source Code Folder (to be used in later deliverables)
+   Folder name: src
+   Location:     src/
+
+7) Group Info Folder (placeholder under src)
+   Folder name: Group-Info
+   Location:     src/Group-Info/
+
+8) Documents Folder (general project docs, if used)
+   Folder name: docs
+   Location:     docs/
