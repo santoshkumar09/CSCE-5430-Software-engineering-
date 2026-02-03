@@ -45,6 +45,5 @@ Key ideas:
 ├── MoM/                            # Minutes of Meeting (MoM)
 │   └── 2026-01-28-Deliverable1-minutes.md
 ├── src/                            # Source code (to be populated in later deliverables)
-│   └── Group-Info/                 # Initial placeholder / group-related info
 ├── note-deliverable-1.txt          # Map of deliverable files and locations
 └── README.md                       # This file
