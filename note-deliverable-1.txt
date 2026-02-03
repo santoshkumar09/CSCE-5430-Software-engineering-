@@ -2,15 +2,15 @@ Deliverable 1 – File Map
 
 1) Main Report
    File name: Deliverable-I.docx
-   Location:  Deliverable 1/Deliverable-I.docx
+   Location:  docs/Deliverable 1/Deliverable-1.docx
 
 2) Presentation Slide Deck
    File name: Deliverable-I-Presentation.pptx
-   Location:  Deliverable 1/Deliverable-I-Presentation.pptx
+   Location:  docs/Deliverable 1/Deliverable-1-Presentation.pptx
 
 3) Presentation Video
    File name: Deliverable-I-Presentation.mp4
-   Location:  Deliverable 1/Deliverable-I-Presentation.mp4
+   Location:  docs/Deliverable 1/Deliverable-1-Presentation.mp4
 
 4) README (Repository Overview and Directory Structure)
    File name: README.md
@@ -26,8 +26,9 @@ Deliverable 1 – File Map
 
 7) Group Info Folder (placeholder under src)
    Folder name: Group-Info
-   Location:     src/Group-Info/
+   Location:    Group-Info (repository root)
 
 8) Documents Folder (general project docs, if used)
    Folder name: docs
    Location:     docs/
+
