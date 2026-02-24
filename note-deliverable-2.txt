@@ -1,0 +1,47 @@
+Deliverable 2 – Requirements Specifications
+Course: CSCE 5430 – Spring 2026
+Due Date: February 23, 2026
+
+========================================
+DELIVERABLE FILES AND LOCATIONS
+========================================
+
+1. Main Report
+   File name : Deliverable-2.pdf
+   Location  : docs/Deliverable 2/Deliverable-2.pdf
+
+2. Main Report (Word format)
+   File name : Deliverable-2.docx
+   Location  : docs/Deliverable 2/Deliverable-2.docx
+
+3. System Architecture Diagram
+   File name : Deliverable-2_System_Architecture.png
+   Location  : docs/Deliverable 2/Deliverable-2_System_Architecture.png
+
+4. Meeting Minutes (Deliverable 2)
+   File name : 2026-02-18-Deliverable2-minutes.md
+   Location  : MoM/2026-02-18-Deliverable2-minutes.md
+
+5. Meeting Minutes (Deliverable 1 reference)
+   File name : 2026-01-28-Deliverable1-minutes.md
+   Location  : MoM/2026-01-28-Deliverable1-minutes.md
+
+6. README
+   File name : README.md
+   Location  : README.md (repository root)
+
+========================================
+REPORT CONTENTS SUMMARY
+========================================
+
+The Deliverable-2 report contains:
+  1. Overall System Structure with Architecture Diagram
+  2. Requirements Specifications
+     a. Functional Requirements (FR-1 to FR-45)
+     b. Non-Functional Requirements (NFR-1 to NFR-11)
+     c. Interfaces (User, Hardware, Software, Communication)
+  3. Three-Phase Incremental Development Plan
+  4. Member Contribution Table
+
+NOTE: Meeting minutes are stored in /MoM and are
+NOT included in the report document per instructions.

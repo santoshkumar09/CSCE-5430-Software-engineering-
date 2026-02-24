@@ -1,10 +1,8 @@
 
 ***
 
-## MoM – 2026-01-28-Deliverable1-minutes.md  
-(put this in `MoM/2026-01-28-Deliverable1-minutes.md`)
+## MoM – 2026-01-28-Deliverable1-minutes.md
 
-```markdown
 # Minutes of Meeting – Deliverable 1 Kickoff
 
 **Date:** 28 January 2026  
@@ -159,4 +157,4 @@ A more detailed week-by-week breakdown will be included in the Deliverable 1 doc
 ## 9. Meeting Close
 
 The meeting ended at 8:00 PM CST.  
-Next planned sync: [insert next meeting date/time, e.g., 2026-01-30, 7:00 PM CST] for progress check on Deliverable 1.
+Next planned sync: 2026-01-30, 7:00 PM CST for progress check on Deliverable 1.
