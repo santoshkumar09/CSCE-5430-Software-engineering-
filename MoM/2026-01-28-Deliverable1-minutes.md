@@ -132,7 +132,7 @@ A more detailed week-by-week breakdown will be included in the Deliverable 1 doc
   - note-deliverable-1.txt: Venkata Sai  
   - Minutes of meeting file: Ruchitha  
 
-**Decision:** First draft of report and slides to be completed by [insert date, e.g., 2026-02-01]; final edits one day before deadline.
+**Decision:** First draft of report and slides to be completed by 02/01/2026; final edits one day before deadline.
 
 ---
 
