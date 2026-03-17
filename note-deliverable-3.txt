@@ -1,0 +1,67 @@
+Deliverable 3 – Project Phase 1
+Course: CSCE 5430 – Spring 2026
+Due Date: March 16, 2026
+
+========================================
+DELIVERABLE FILES AND LOCATIONS
+========================================
+
+1. Main Report
+   File name : Deliverable-3.pdf
+   Location  : docs/Deliverable 3/Deliverable-3.pdf
+
+2. Main Report (Word format)
+   File name : Deliverable-3.docx
+   Location  : docs/Deliverable 3/Deliverable-3.docx
+
+3. Core Functionalities Document (Code Inspection)
+   File name : inspection-code-team-name.txt
+   Location  : inspection-code-team-name.txt (repository root)
+
+4. Phase 1 Source Code – Backend
+   Location  : phase1/backend/
+
+5. Phase 1 Source Code – Frontend
+   Location  : phase1/frontend/
+
+6. Phase 1 Docker Compose
+   File name : docker-compose.yml
+   Location  : phase1/docker-compose.yml
+
+7. UML Diagrams
+   File name : Class Diagram.png
+               Sequence — Job CRUD & Status Update.png
+               Sequence — Login & Token Auth.png
+               Sequence — User Registration.png
+               Use Case Diagram.png
+
+   Location  : docs/Deliverable 3/uml/
+
+8. Meeting Minutes (Deliverable 3)
+   File name : 2026-03-16-Deliverable3-minutes.md
+   Location  : MoM/2026-03-16-Deliverable3-minutes.md
+
+9. README
+   File name : README.md
+   Location  : phase1/README.md (repository root)
+
+========================================
+REPORT CONTENTS SUMMARY
+========================================
+
+The Deliverable-3 report contains:
+  1. Phase 1 Requirements (FR-1 to FR-15) with detailed descriptions
+  2. UML Design for Phase 1
+     a. Class Diagram
+     b. Sequence Diagram
+     c. Use Case Diagram (normal + error cases)
+  3. Coding / AI Usage Report
+  4. Test Cases (unit tests) for Phase 1
+  5. User Manual (installation and usage)
+  6. Compilation and Run Instructions
+  7. Peer Review Feedback and Actions Taken
+  8. Reflection (accomplished, went well, improvements)
+  9. Member Contribution Table
+
+NOTE: Meeting minutes are stored in /MoM and are
+NOT included in the report document per instructions.
