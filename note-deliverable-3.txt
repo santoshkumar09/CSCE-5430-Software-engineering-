@@ -15,8 +15,8 @@ DELIVERABLE FILES AND LOCATIONS
    Location  : docs/Deliverable 3/Deliverable-3.docx
 
 3. Core Functionalities Document (Code Inspection)
-   File name : inspection-code-6 engineers.txt
-   Location  : inspection-code-6 engineers.txt (repository root)
+   File name : inspection-code-6 engineers.pdf
+   Location  : inspection-code-6 engineers.pdf (repository root)
 
 4. Phase 1 Source Code – Backend
    Location  : phase1/backend/
