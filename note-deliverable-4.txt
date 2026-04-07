@@ -1,0 +1,121 @@
+Deliverable 4 – Project Phase 2
+Course: CSCE 5430 – Spring 2026
+Due Date: April 6, 2026
+
+========================================
+DELIVERABLE FILES AND LOCATIONS
+========================================
+
+1. Main Report
+   File name : Deliverable-4.pdf
+   Location  : docs/Deliverable 4/Deliverable-4.pdf
+
+2. Main Report (Word format)
+   File name : Deliverable-4.docx
+   Location  : docs/Deliverable 4/Deliverable-4.docx
+
+3. Core Functionalities Document (Code Inspection)
+   File name : inspection-code-6 engineers-phase2.pdf
+   Location  : inspection-code-6 engineers-phase2.pdf (repository root)
+
+4. Phase 2 Source Code – Backend
+   Location  : phase2/backend/
+
+5. Phase 2 Source Code – Frontend
+   Location  : phase2/frontend/
+
+6. Phase 2 Docker Compose
+   File name : docker-compose.yml
+   Location  : phase2/docker-compose.yml
+
+7. UML Diagrams (draw.io) – Phase 2
+   File name : class-diagram-phase2.drawio
+              sequence-diagram-phase2.drawio
+              usecase-diagram-phase2.drawio
+   Location  : docs/Deliverable 4/uml/
+
+8. Meeting Minutes (Deliverable 4)
+   File name : 2026-04-06-Deliverable4-minutes.md
+   Location  : MoM/2026-04-06-Deliverable4-minutes.md
+
+9. README
+   File name : README.md
+   Location  : README.md (repository root)
+
+========================================
+REPORT CONTENTS SUMMARY
+========================================
+
+The Deliverable-4 report contains:
+  1. Phase 2 Requirements (FR-16 to FR-30, FR-43 to FR-45)
+     with detailed implementation descriptions
+  2. UML Design for Phase 2
+     a. Class Diagram (Phase 2 additions)
+     b. Sequence Diagram (Gmail Auto-Status + Suggestion Review)
+     c. Use Case Diagram (normal + error cases)
+  3. Coding / AI Usage Report
+  4. Test Cases (unit tests) for Phase 2
+  5. User Manual (Phase 2 features)
+  6. Compilation and Run Instructions (Phase 2)
+  7. Code Inspection Feedback and Actions Taken
+  8. Reflection
+  9. Member Contribution Table
+
+NOTE: Meeting minutes are stored in /MoM and are
+NOT included in the report document per instructions.
+
+========================================
+GITHUB REPOSITORY STRUCTURE
+========================================
+
+ai-job-tracker/
+├── Note-deliverable-4.txt                     <- this file (root)
+├── inspection-code-team-name-phase2.docx      <- root
+├── README.md                                  <- root
+├── phase1/                                    <- Phase 1 code (unchanged)
+├── phase2/
+│   ├── backend/
+│   │   ├── Dockerfile
+│   │   ├── requirements.txt
+│   │   ├── .env
+│   │   └── app/
+│   │       ├── main.py
+│   │       ├── models.py
+│   │       ├── schemas.py
+│   │       ├── security.py
+│   │       ├── dependencies.py
+│   │       ├── database.py
+│   │       ├── routers/
+│   │       │   ├── auth.py, users.py, jobs.py
+│   │       │   ├── gmail.py      (NEW)
+│   │       │   └── ai.py         (NEW)
+│   │       └── services/
+│   │           ├── gmail_service.py
+│   │           ├── ai_classifier.py
+│   │           ├── email_parser.py
+│   │           └── scheduler.py
+│   │   └── tests/
+│   │       ├── conftest.py
+│   │       ├── test_auth.py, test_jobs.py
+│   │       ├── test_gmail.py     (NEW)
+│   │       └── test_ai.py        (NEW)
+│   ├── frontend/
+│   │   └── src/pages/
+│   │       ├── Settings.tsx, Suggestions.tsx, AIAssistant.tsx (NEW)
+│   │       └── components/NotificationBanner.tsx (NEW)
+│   └── docker-compose.yml
+├── docs/
+│   ├── Deliverable 2/
+│   ├── Deliverable 3/
+│   └── Deliverable 4/
+│       ├── Deliverable-4.pdf
+│       ├── Deliverable-4.docx
+│       └── uml/
+│           ├── class-diagram-phase2.drawio
+│           ├── sequence-diagram-phase2.drawio
+│           └── usecase-diagram-phase2.drawio
+└── MoM/
+    ├── 2026-01-28-Deliverable1-minutes.md
+    ├── 2026-02-18-Deliverable2-minutes.md
+    ├── 2026-03-16-Deliverable3-minutes.md
+    └── 2026-04-06-Deliverable4-minutes.md
