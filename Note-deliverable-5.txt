@@ -1,0 +1,142 @@
+Deliverable 5 – Project Phase 3
+Course: CSCE 5430 – Spring 2026
+Due Date: April 27, 2026
+
+========================================
+DELIVERABLE FILES AND LOCATIONS
+========================================
+
+1. Main Report
+   File name : Deliverable-5.pdf
+   Location  : docs/Deliverable 5/Deliverable-5.pdf
+
+2. Main Report (Word format)
+   File name : Deliverable-5.docx
+   Location  : docs/Deliverable 5/Deliverable-5.docx
+
+3. Core Functionalities Document (Code Inspection)
+   File name : inspection-code-team-name-phase3.docx
+   Location  : inspection-code-team-name-phase3.docx (repository root)
+
+4. Phase 3 Source Code – Backend
+   Location  : phase3/backend/
+
+5. Phase 3 Source Code – Frontend
+   Location  : phase3/frontend/
+
+6. Phase 3 Docker Compose
+   File name : docker-compose.yml
+   Location  : phase3/docker-compose.yml
+
+7. Meeting Minutes (Deliverable 5)
+   File name : 2026-04-27-Deliverable5-minutes.md
+   Location  : MoM/2026-04-27-Deliverable5-minutes.md
+
+8. README
+   File name : README.md
+   Location  : README.md (repository root)
+
+========================================
+REPORT CONTENTS SUMMARY
+========================================
+
+The Deliverable-5 report contains:
+  1. Phase 3 Requirements (FR-31 to FR-42)
+     with detailed implementation descriptions
+     (AI Apply Assistant + Notifications & Reminders)
+  2. UML Design for Phase 3
+     a. Class Diagram (Phase 3 additions: UserPreferences,
+        NotificationType, AIAssistantService, NotificationService)
+     b. Sequence Diagram (AI Bullets → Save to Notes;
+        APScheduler Follow-Up Reminder flow)
+     c. Use Case Diagram (normal + error cases, all 3 phases)
+  3. Coding / AI Usage Report
+     (Claude Sonnet 4.6, GitHub Copilot; prompts, hallucinations, fixes)
+  4. Test Cases
+     - Unit tests: test_ai_assistant.py (7 tests)
+     - Unit tests: test_notifications.py (5 tests)
+     - System tests: test_system.py (6 end-to-end tests)
+     - Total: 37 tests across all phases
+  5. User Manual (Phase 3 features)
+  6. Compilation and Run Instructions (Phase 3)
+  7. Peer Review Feedback (4 items from Phase 2 inspection)
+  8. Feature Summary, Limitations, and Future Plans
+     (all 42 FRs implemented; 8 known limitations; 8-item roadmap)
+  9. Reflection
+  10. Member Contribution Table (6 members)
+
+NOTE: Meeting minutes are stored in /MoM and are
+NOT included in the report document per instructions.
+
+========================================
+GITHUB REPOSITORY STRUCTURE
+========================================
+
+ai-job-tracker/
+├── Note-deliverable-5.txt                     <- this file (root)
+├── inspection-code-team-name-phase3.docx      <- root
+├── README.md                                  <- root
+├── src
+      ├──phase1/                                    <- Phase 1 code (unchanged)
+      ├── phase2/                                    <- Phase 2 code (unchanged)
+      ├── phase3/
+      │   ├── backend/
+      │   │   ├── Dockerfile
+      │   │   ├── requirements.txt
+      │   │   ├── .env
+      │   │   └── app/
+      │   │       ├── main.py
+      │   │       ├── models.py              (updated: assessment_deadline, NotificationType)
+      │   │       ├── schemas.py
+      │   │       ├── security.py
+      │   │       ├── dependencies.py
+      │   │       ├── database.py
+      │   │       ├── routers/
+      │   │       │   ├── auth.py, users.py, jobs.py
+      │   │       │   ├── gmail.py
+      │   │       │   ├── ai.py              (updated: new AI assistant endpoints)
+      │   │       │   └── notifications.py   (NEW)
+      │   │       └── services/
+      │   │           ├── gmail_service.py
+      │   │           ├── ai_classifier.py   (updated: extract_deadline method)
+      │   │           ├── email_parser.py
+      │   │           ├── scheduler.py       (updated: reminder jobs)
+      │   │           ├── ai_assistant.py    (NEW)
+      │   │           └── notification_service.py (NEW)
+      │   │   └── tests/
+      │   │       ├── conftest.py
+      │   │       ├── test_auth.py, test_jobs.py
+      │   │       ├── test_gmail.py, test_ai.py
+      │   │       ├── test_ai_assistant.py   (NEW)
+      │   │       ├── test_notifications.py  (NEW)
+      │   │       └── test_system.py         (NEW)
+      │   ├── frontend/
+      │   │   └── src/
+      │   │       ├── pages/
+      │   │       │   ├── Settings.tsx       (updated: ReminderSettings section)
+      │   │       │   ├── Suggestions.tsx
+      │   │       │   ├── AIAssistant.tsx    (updated: AIAssistantPanel with 4 tabs)
+      │   │       │   └── JobDetail.tsx      (updated: AI panel embedded)
+      │   │       └── components/
+      │   │           ├── NotificationBanner.tsx
+      │   │           ├── NotificationPanel.tsx  (NEW)
+      │   │           ├── AIAssistantPanel.tsx   (NEW)
+      │   │           └── KeywordGapDisplay.tsx  (NEW)
+      │   └── docker-compose.yml
+├── docs/
+│   ├── Deliverable 2/
+│   ├── Deliverable 3/
+│   ├── Deliverable 4/
+│   └── Deliverable 5/
+│       ├── Deliverable-5.pdf
+│       ├── Deliverable-5.docx
+│       └── uml/
+│           ├── Deliverable5_ClassDiagram.drawio
+│           ├── Deliverable5_SequenceDiagram.drawio
+│           └── Deliverable5_UseCaseDiagram.drawio
+└── MoM/
+    ├── 2026-01-28-Deliverable1-minutes.md
+    ├── 2026-02-18-Deliverable2-minutes.md
+    ├── 2026-03-16-Deliverable3-minutes.md
+    ├── 2026-04-06-Deliverable4-minutes.md
+    └── 2026-04-27-Deliverable5-minutes.md
